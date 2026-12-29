@@ -13,20 +13,20 @@ import net.minecraftforge.fml.relauncher.SideOnly;
 
 @Mod.EventBusSubscriber(modid = MineTech.MODID)
 public class ModItems {
-    public static final Item TEST_ITEM = new Item()
-            .setRegistryName(MineTech.MODID, "test_item")
-            .setUnlocalizedName("test_item")
+    public static final Item AZRIUM = new Item()
+            .setRegistryName(MineTech.MODID, "azrium")
+            .setUnlocalizedName("azrium")
             .setCreativeTab(CreativeTabs.MISC);
 
     @SubscribeEvent
     public static void items(RegistryEvent.Register<Item> e) {
-        e.getRegistry().register(TEST_ITEM);
+        e.getRegistry().register(AZRIUM);
     }
 
     @SubscribeEvent
     @SideOnly(Side.CLIENT)
     public static void models(ModelRegistryEvent e) {
-        ModelLoader.setCustomModelResourceLocation(TEST_ITEM, 0,
-                new ModelResourceLocation(TEST_ITEM.getRegistryName(), "inventory"));
+        ModelLoader.setCustomModelResourceLocation(AZRIUM, 0,
+                new ModelResourceLocation(AZRIUM.getRegistryName(), "inventory"));
     }
 }
